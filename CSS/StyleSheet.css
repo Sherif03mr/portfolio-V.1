@@ -1,0 +1,52 @@
+/*Selector{
+    property:value;
+    property:value;
+}*/
+/* . before selector is for class & # is for id */
+/* To target all paragraphs use selector(p) */
+div{/*background is a shortcut for all background properties */
+    background-color: white; /* Color Name */
+    background-color: rgb(255 255 255 / 100%); /* Red Green Blue /Alpha Channel% */
+    background-color: #ffffff; /* (Hex Color)RR GG BB (Scale from 0 to f) */
+    background-image: url("/PersonalPage/Media/Logo/logo.jpg");
+    background-repeat: no-repeat ; /* repeat for x and y & repeat-x for horizontal & repeat-y for vertical & no-repeat */
+    background-attachment: scroll; /* scroll non-scrolling background & fixed for scrolling background */
+    background-position: center;/* or use (..px ..px) or use (..% ..%) */
+    background-size: cover;
+}
+/*
+padding : is an outer frame of the element (part of element)
+border : is an outer frame of the padding (part of element)
+margin : is an outer frame of the border (not part of element)
+outline : like border as properties but it's outer the border
+*/
+/*
+padding, border and margin work the same as each other but border have more properties like color and style
+*/
+div{/* padding is a shortcut for all padding properties or use padding: y x y x with px or ..% */
+    padding-top: initial;
+    padding-right: initial;
+    padding-bottom: initial;
+    padding-left: initial;
+    border: 20px;
+    border-color: red;
+    border-style: solid dashed dotted double;
+    border-radius: 10px; /*for curve*/
+    width: 70%; /* width of the element */
+    margin: auto;/* auto is for auto count the values after set any width */
+}
+/*
+Display : 1.block
+                a.Tack full width if no width
+                b.Add line block
+                c.Respect padding, margin, width and height
+          2.inline
+                a.Do not respect width and height
+                b.Respect padding and margin (only from left and right)
+                c.Do not add line block
+                d.Allow to add element after and before it
+          3.inline-block
+                a.Allow to add element after and before it
+                b.Respect padding, margin, width, height
+*/
+

@@ -1,0 +1,55 @@
+.Contact{
+    width: 70%;
+    margin: auto;
+    padding-bottom: 150px;
+    padding-top: 150px;
+}
+
+.Contact-Head{
+    border-bottom: 1px solid black;
+    display: flex;
+}
+
+.T{
+    width: 50%;
+}
+
+.Links{
+    width: 50%;
+    margin: auto;
+}
+
+.link{
+    margin: 20px 5px 20px 5px;
+}
+
+.Mail{
+    display: flex;
+    margin: 40px 0;
+    .mm{
+        width: 50%;
+        margin-right: 5%;
+    }
+    .img1{
+        width: 18%;
+        height: 200px;
+        margin: 2% 2% 2% 0;
+    }
+    .img2{
+        width: 28%;
+        height: 200px;
+        margin: 2% 0 2% 2%;
+    }
+}
+
+@media (max-width: 430px){
+    .img1{
+        display: none;
+    }
+    .img2{
+        display: none;
+    }
+    .mm{
+        width: 100%
+    }
+}
