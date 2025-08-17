@@ -1,6 +1,6 @@
 <h1 align="center">
   <br>
-  <a href="https://github.com/sherif03mr/Portfolio-V.1.0"><img src="https://raw.githubusercontent.com/sherif03mr/Portfolio-V.1.0/main/logo.png" alt="Sherif Omar" width="200"></a>
+  <a href="https://github.com/Sherif03mr/portfolio-V.1"><img src="https://github.com/Sherif03mr/portfolio-V.1/blob/main/logo.png" alt="Sherif Omar" width="200"></a>
   <br>
   Personal Portfolio
   <br>
